@@ -19,7 +19,9 @@ _**Bot**_ Commands will _ALWAYS_ be passed in at the bot's initial start up in t
 **_Example Bot Command via Ubuntu CLI_**: `./discord-ec2-manager -t 1a2b3c4d5e6f7g8h9i1a2b3c4d5e6f7g8h9i -c 1234567890 -i i-abcde123456`
 
 ## Installation Guides
-_Coming soon_
+There are two main ways to "install" the bot and get it up and running, both are detailed in separate documentation pages below:
+* [Locally (CLI)](https://google.com)
+* [Amazon Web Services ECS Fargate (Docker)](https://google.com)
 
 ## Documentation
 | **_Discord_ Commands** | **_Bot_ Commands** |
