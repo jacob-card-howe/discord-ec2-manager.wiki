@@ -30,7 +30,7 @@ ___
 ## Documentation
 | **_Discord_ Commands** | **_Bot_ Commands** |
 |----------------------|------------------|
-| [Command List & Pages](https://google.com) | [Parameter Flags & Explainations](https://google.com) |
+| [Command List & Pages](https://github.com/jacob-howe/discord-ec2-manager/wiki/Discord-Commands) | [Parameter Flags & Explainations](https://google.com) |
 ___
 
 ## Discord EC2 Manager Resources
